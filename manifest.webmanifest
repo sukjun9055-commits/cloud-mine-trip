@@ -1,0 +1,32 @@
+{
+  "name": "구름섬 광부",
+  "short_name": "구름섬 광부",
+  "description": "구름섬에서 수정을 캐고 다리를 놓아 무사히 돌아오는 길 찾기 퍼즐 게임. 꽃구름 정원부터 별빛 항로까지 40개 섬을 탐험하세요.",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#102339",
+  "background_color": "#102339",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
